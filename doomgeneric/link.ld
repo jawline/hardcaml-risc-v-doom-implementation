@@ -27,6 +27,8 @@ SECTIONS
     .bss : ALIGN(4)
     {
         _sbss = .;
+        *(.sbss)
+        *(.sbss*)
         *(.bss)
         *(.bss*)
         *(COMMON)
